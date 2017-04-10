@@ -10,8 +10,6 @@ As above, it's easier to list what you can't do than what you can, along with so
 
 As the Neo-Geo is often considered the bar standard for sprites, and the SNES the same for its powerful layer manipulation, we'll include both to give you a rough idea of what OpenBOR can really do. Note, this is an apples to oranges comparison so far as technical aspects go - OpenBOR is software, not hardware. Nor are we trying to disparage old systems. This is again just to give you a general concept of OpenBOR's graphical capability.
 
-Also note all of the information below is "out of the box" capability. In experienced hands any hardware or software can do far more than than raw numbers would indicate. This goes for OpenBOR too! :)
-
 ## Screen
 
 | Attribute        | OpenBOR                                                                         | Neo-Geo | SNES             | Notes |
