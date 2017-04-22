@@ -1,4 +1,4 @@
-# System Variants
+# System Variants (In Progress)
 
 System variants are global variables that OpenBOR relies upon to conduct its various operations. OpenBOR script allows access to several of these through the _openborvariant()_ and _setopenborvariant()_ methods. 
 
