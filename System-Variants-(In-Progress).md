@@ -99,7 +99,7 @@ Maximum number of entities allowed in play.
 
 Current engine update rate. Under optimal conditions, OpenBOR runs at 250FPS. ~60FPS is required for smooth game play.
 
-### freeram
+### freeram (int, read only)
 
 Available memory. As a 32bit application, OpenBOR can "see" ~2GB of RAM according to the limits of your hardware and operating system.
 
