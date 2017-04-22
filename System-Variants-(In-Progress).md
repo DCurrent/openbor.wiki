@@ -75,7 +75,7 @@ Index of the current global palette in use. See level palettes for details on th
 
 File name of current scene.
 
-### current_set
+### current_set (int, read only)
 
 Index of the current set.
 
@@ -83,7 +83,7 @@ Index of the current set.
 
 Current stage within a level. 
 
-### effectvol (int)
+### effectvol (int, read only)
 
 Current menu setting for sound effect volume
 
