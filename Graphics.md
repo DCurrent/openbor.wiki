@@ -64,4 +64,4 @@ As the Neo-Geo is often considered the bar standard for sprites, and the SNES th
 
 # Other
 
-OpenBOR doesn't just display sprites. Special commands allow drawing your own lines, shapes, text, and images directly to the display. If that isn't enough, you may even define areas called screens which operate entirely independent of each other, draw graphics to them at will, and when you are ready, render them on the main display. With a little creativity, the possibilities are essentially endless! 
+OpenBOR doesn't just display sprites. Special commands allow drawing your own lines, shapes, text, and images directly to the display, with all the same graphical effects available to sprites. If that isn't enough, you may even define areas called screens which operate entirely independent of each other, draw graphics to them at will, and when you are ready, render them on the main display. Using this technique enables effects like picture in picture, full screen zoom, and many others. With a little creativity, the possibilities are essentially endless! 
