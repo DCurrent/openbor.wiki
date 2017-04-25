@@ -103,6 +103,10 @@ Current engine update rate. Under optimal conditions, OpenBOR runs at 250FPS. ~6
 
 Available memory. As a 32bit application, OpenBOR can "see" ~2GB of RAM according to the limits of your hardware and operating system.
 
+### sets_count (int) ###
+
+Current number of level sets (practice, easy, hard, etc.) loaded.
+
 
 ***
 
