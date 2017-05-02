@@ -23,3 +23,9 @@ Entities are the basic interactive objects in a module. Player characters, enemi
 ## Model
 
 Models are the building blocks of an entity. Models describe the default attributes that an entity is given when it spawns into play, such as the visual sprites, starting hit points, animations, collision boxes, and so on. Models themselves are all unique, but one model may be used to create many entities. For example, you might have a basic enemy character named John Jerk. Then during the game, you decide to spawn three John Jerks with new names to fight the player. Joe, Jack, and Josh are now each an independent entity that will possess the basic attributes of the John Jerk model. Also see [Entity](#entity).
+
+## Module
+
+Modules are the games you create yourself or download from others to play with OpenBOR. Modules contain all of the assets needed to play an OpenBOR game inside a folder named _data_. Some basic text files are required to be housed directly in the __data__ folder, but beyond that you are free to create whatever sub structure of files and folders you're comfortable with. 
+
+Modules are typically compressed into single .pak files using the Packer tool, and a .pak file of some sort (even if blank) is required to start up a module. However, once started up, OpenBOR can (and will) load module assets directly from any __data__ folder placed in the same directory as the OpenBOR engine. Note also that when this happens, the contents of this __data__ folder will override matching contents in the .pak file. This is to allow easy module editing and testing without having to repack assets over and over again. 
