@@ -1,2 +1,19 @@
 Levels - In progress
 
+## Script
+
+Level properties are open to script. OpenBOR loads one level at a time, and purges the level when completed. This is done as a memory saving measure, and means that a given level's properties are only available while that level is active.
+
+Get a level property.
+````
+mixed value = get_level_property(void level_handle, int property);
+````
+* **level_handle** is a pointer to the target level. This is for future compatibility. For now, always pass _NULL()_ to target the current level.
+* **property** accepts a LEVEL_PROP_... integer constant. See below for the list of available properties.
+
+Modify a level property.
+````
+set_level_property(void level_handle, int property, mixed value);
+````
+* **value** is the new value for target property.
+
