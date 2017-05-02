@@ -18,8 +18,8 @@ The display screen where images of the game world are drawn. Screens obviously e
 
 ## Entity
 
-Entities are the basic interactive objects in a module. Player characters, enemies to fight, obstacles to break - these are all entities. Being the main interactive element, entities are obviously very sophisticated. Entities run animations, execute scripts, have lots of predefined behaviors, "live" or "die", and so on. Much of this manual will be dedicated to building and working with entities. 
+Entities are the basic interactive objects in a module. Player characters, enemies to fight, obstacles to break - these are all entities. Being the main interactive element, entities are obviously very sophisticated. Entities run animations, execute scripts, have lots of predefined behaviors, "live" or "die", and so on. Much of this manual will be dedicated to building and working with entities. Also see [Model](#model).
 
 ## Model
 
-Models are the building blocks of an entity. Models describe the default attributes that an entity is given when it spawns into play, such as the visual sprites, starting hit points, animations, collision boxes, and so on. Models themselves are all unique, but one model may be used to create many entities. For example, you might have a basic enemy character named John Jerk. Then during the game, you decide to spawn three John Jerks with new names to fight the player. Joe, Jack, and Josh are now each an independent entity that will possess the basic attributes of the John Jerk model.  
+Models are the building blocks of an entity. Models describe the default attributes that an entity is given when it spawns into play, such as the visual sprites, starting hit points, animations, collision boxes, and so on. Models themselves are all unique, but one model may be used to create many entities. For example, you might have a basic enemy character named John Jerk. Then during the game, you decide to spawn three John Jerks with new names to fight the player. Joe, Jack, and Josh are now each an independent entity that will possess the basic attributes of the John Jerk model. Also see [Entity](#entity).
