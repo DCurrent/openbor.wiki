@@ -15,3 +15,11 @@ The display screen where images of the game world are drawn. Screens obviously e
 * **X:** Horizontal, that is, left and right. X measurements for game play are usually left to right, but may vary depending on the stage and settings. For the screen, X is always measured left to right.
 * **Y:** Vertical, up and down. In the game field, Y acts as an altitude, such as when jumping or falling. Y is from bottom to top, typically from the Base. For the screen, Y is measured from the topmost pixel (0) to the bottom (current vertical resolution).
 * **Z:** Z is the depth in and out of a player's point of view. In the game field, this usually represents walking laterally in relation to the on screen characters, or Up and Down in relation to the player. Z is measured from away from the player's viewpoint and increases approaching the player. For the screen, Z is a layering tool. Items with a lower Z value are drawn first, meaning items with higher Z numbers will over lay them. Note that as items move about the game field Z axis, by default their Z axis on the screen changes accordingly. Thus a player character standing behind a box may move in front of the box. Items can however be forced to occupy a static Z position in the screen if needed.
+
+## Entity
+
+Entities are the basic interactive objects in a module. Player characters, enemies to fight, obstacles to break - these are all entities. Being the main interactive element, entities are obviously very sophisticated. Entities run animations, execute scripts, have lots of predefined behaviors, "live" or "die", and so on. Much of this manual will be dedicated to building and working with entities. 
+
+## Model
+
+Models are the building blocks of an entity. Models describe the default attributes that an entity is given when it spawns into play, such as the visual sprites, starting hit points, animations, collision boxes, and so on. Models themselves are all unique, but one model may be used to create many entities. For example, you might have a basic enemy character named John Jerk. Then during the game, you decide to spawn three John Jerks with new names to fight the player. Joe, Jack, and Josh are now each an independent entity that will possess the basic attributes of the John Jerk model.  
