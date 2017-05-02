@@ -17,3 +17,31 @@ set_level_property(void level_handle, int property, mixed value);
 ````
 * **value** is the new value for target property.
 
+### Property List
+
+#### LEVEL_PROP_AUTO_SCROLL_DIRECTION
+
+Controls the direction level scrolls if auto scrolling is active. Uses the following integer constants.
+
+* SCROLL_RIGHT
+* SCROLL_DOWN
+* SCROLL_LEFT
+* SCROLL_UP
+* SCROLL_BACK
+* SCROLL_BOTH
+* SCROLL_RIGHTLEFT
+* SCROLL_LEFTRIGHT
+* SCROLL_INWARD
+* SCROLL_OUTWARD
+* SCROLL_OUTIN
+* SCROLL_INOUT
+* SCROLL_UPWARD
+* SCROLL_DOWNWARD
+
+#### LEVEL_PROP_AUTO_SCROLL_X
+
+Floating decimal. Controls auto scrolling speed along X axis.
+
+#### LEVEL_PROP_AUTO_SCROLL_Y
+
+Floating decimal. Controls auto scrolling speed along Y axis.
