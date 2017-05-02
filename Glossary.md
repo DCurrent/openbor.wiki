@@ -1,0 +1,17 @@
+## Axis
+Describes the planes of position and movement on the screen and in the play field, measured by pixels.
+
+### Game Field
+
+The game field is the "world" - a virtual space entities occupy during the game. This game field is a three dimensional space with very granular position and movement (Axis pixels are represented by lengthy floating point decimals). For most purposes, you don't need to worry about that kind of precision, in fact you can't unless working with scripts. This is because almost all text commands work in whole pixels.
+
+### Screen
+
+The display screen where images of the game world are drawn. Screens obviously exist only in two dimensions. The third, (Z) dimension determines the order objects are drawn. See Z axis for details.
+
+### Types
+
+* **Base:** As the name implies, Base is a "base" that defines an entity's default Y axis. For example, if the player is standing on the default "floor" of a level, their base is 0. If they jump up onto a wall or platform, their base is now the height of that platform.
+* **X:** Horizontal, that is, left and right. X measurements for game play are usually left to right, but may vary depending on the stage and settings. For the screen, X is always measured left to right.
+* **Y:** Vertical, up and down. In the game field, Y acts as an altitude, such as when jumping or falling. Y is from bottom to top, typically from the Base. For the screen, Y is measured from the topmost pixel (0) to the bottom (current vertical resolution).
+* **Z:** Z is the depth in and out of a player's point of view. In the game field, this usually represents walking laterally in relation to the on screen characters, or Up and Down in relation to the player. Z is measured from away from the player's viewpoint and increases approaching the player. For the screen, Z is a layering tool. Items with a lower Z value are drawn first, meaning items with higher Z numbers will over lay them. Note that as items move about the game field Z axis, by default their Z axis on the screen changes accordingly. Thus a player character standing behind a box may move in front of the box. Items can however be forced to occupy a static Z position in the screen if needed.
