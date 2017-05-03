@@ -45,3 +45,28 @@ Floating decimal. Controls auto scrolling speed along [X axis](Glossary#axis).
 #### LEVEL_PROP_AUTO_SCROLL_Y
 
 Floating decimal. Controls auto scrolling speed along [Y axis](Glossary#axis).
+
+#### LEVEL_PROP_BASEMAP_COLLECTION
+
+Access the level's collection of [basemaps](basemaps). 
+
+#### LEVEL_PROP_BASEMAP_COUNT
+
+Number of [basemaps](basemaps) in the level.
+
+#### LEVEL_PROP_BOSS_COUNT
+
+Number of [entities](Glossary#entity) marked as a boss.
+
+#### LEVEL_PROP_BOSS_MUSIC_NAME
+
+Filename of [music track](Audio#music) that will play when a boss is spawned into level.
+
+#### LEVEL_PROP_BOSS_MUSIC_OFFSET
+
+Boss music offset point. See [music](Audio#music).
+
+#### LEVEL_PROP_BOSS_SLOW
+
+Slow motion effect when a boss is defeated.
+
