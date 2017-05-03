@@ -45,9 +45,9 @@ Alright, so we got a property, why not modify it too? That's no problem. We alre
 pos_x += 10; // Increase by 10 pixels forward.
 set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);
 ````
-So we took the x position from earlier, added 10 to it, and set that as the new value for our hole instance.
+Here we've taken the x position from earlier, added 10 to it, and set that as the new value for our hole instance.
 
-#### Putting It Together
+##### Putting It Together
 
 Let's see what our example case looks like all put together.
 
@@ -71,13 +71,13 @@ pos_x += 10;
 // Apply new position to the hole.
 set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);
 ````
-Not bad ehh? It takes us a couple of steps to get down to the item we want to modify, but like any variable, once we have the item handle it can be reused until the script instance is terminated. But that's just scratching the surface. What happens if we aren't sure which hole we want to mess with, or maybe we just want to mess with all of them. Move onto [Iteration](#iteration) and let's find out!
+Not bad ehh? It takes us a couple of steps to get down to the item we want to modify, but like any variable, once we have the item handle it can be reused until the script instance is terminated. That's just scratching the surface. What happens if we aren't sure which hole we want to mess with, or maybe we just want to mess with all of them. Move onto [Iteration](#iteration) and let's find out!
 
 ### Advanced
 
 #### Iteration
 
-There will be times when we just aren't sure which item in the collection we need. Maybe we're looking for one with a specific name or other property. Maybe we just want to do something to all of them. This is where iteration comes in. Remember how earlier we talked about collections being indexed arrays? All you need is a counter variable and the number of items in a collection, and you are ready to get started.
+There will be times when we just aren't sure which item in the collection we need. Maybe we're looking for one with a specific name or other property. Maybe we just want to do something to all of them. This is where iteration comes in. Remember how earlier we talked about collections being indexed arrays? Throw in a counter variable and the number of items in a collection, and you are ready to get started.
 
 ##### Step 1. Get Collection Handle
 
@@ -138,3 +138,81 @@ Just like that, every hole in the level will shift 10 pixels forward. Let's revi
 1. The value is modified.
 1. Finally, the new value is applied to property.
 1. When the last index is reached, loop will exit and the host function continues.
+
+##### Bring It Together
+
+Once again, let's look at the whole code from start to finish.
+
+````
+void hole_collection;   // Collection of holes.
+void hole_instance;     // Single hole instance.
+int pos_x;              // X position.
+int i;                  // Counter.
+
+// Get hole collection of current level.
+hole_collection = get_level_property(NULL(), openborconstant("LEVEL_PROP_HOLE_COLLECTION"));
+
+// Iterate hole collection
+for(i=0; i<hole_count; i++)
+{
+    // Get the first item from hole collection.
+    hole_instance = get_hole_instance(hole_instance, i);
+    
+    // Get the position of current hole index.
+    poz_x = get_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"));
+
+    // Add 10 pixels to hole position.
+    poz_x += 10;
+    
+    // Apply new position to the hole.
+    set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);    
+}
+````
+
+There's much more you can do here. By inserting a bit of conditional logic, you could search for a specfic hole, or even groups of holes. Maybe you'd only like to move the holes that are at position 400 and below. No problem!
+
+````
+if(pos_x <= 400)
+{
+    // Add 10 pixels to hole position.
+    poz_x += 10;
+    
+    // Apply new position to the hole.
+    set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);   
+}
+````
+
+Now the totality looks like this.
+
+````
+void hole_collection;   // Collection of holes.
+void hole_instance;     // Single hole instance.
+int pos_x;              // X position.
+int i;                  // Counter.
+
+// Get hole collection of current level.
+hole_collection = get_level_property(NULL(), openborconstant("LEVEL_PROP_HOLE_COLLECTION"));
+
+// Iterate hole collection
+for(i=0; i<hole_count; i++)
+{
+    // Get the first item from hole collection.
+    hole_instance = get_hole_instance(hole_instance, i);
+    
+    // Get the position of current hole index.
+    poz_x = get_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"));
+
+    // Only reposition holes that are at position 400 or less.
+    if(pos_x <= 400)
+    {
+        // Add 10 pixels to hole position.
+        poz_x += 10;
+        
+        // Apply new position to the hole.
+        set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);   
+    }
+}
+````
+
+Simple, yes? Collections are immensely powerful, to the point you can almost build modules in run-time! Experiment and try some things for yourself, and as always, see [ChronoCrash](www.chronocrash.com) for any questions.
+
