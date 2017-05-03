@@ -3,7 +3,7 @@ Describes the planes of position and movement on the screen and in the play fiel
 
 ### Game Field
 
-The game field is the "world" - a virtual space entities occupy during the game. This game field is a three dimensional space with very granular position and movement (Axis pixels are represented by lengthy floating point decimals). For most purposes, you don't need to worry about that kind of precision, in fact you can't unless working with scripts. This is because almost all text commands work in whole pixels.
+The game field is the "world" - a virtual space entities occupy during the game. This game field is a three dimensional space with very granular position and movement (Axis are represented by lengthy floating point decimals). For most purposes, you don't need to worry about that kind of precision, in fact you can't unless working with scripts. This is because almost all text commands work in whole pixels.
 
 ### Screen
 
