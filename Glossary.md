@@ -12,10 +12,10 @@ The game field is the "world" - a virtual space entities occupy during the game.
 
 ### Screen
 
-The display screen where images of the game world are drawn. 
+The display screen where images of the game world are drawn. As is likely obvious, screen dimensions are finite from 0 to the limit defined by available resolution - whatever portion of an item is out of bounds simply won't be displayed.
 
 * **Base:** Base is a game world concept only. It does not exist in the screen.
-* **X:** Horizontal, measured from the leftmost screen pixel to right.
+* **X:** Horizontal, measured from the leftmost pixel to right.
 * **Y:** Vertical, measured from the topmost pixel to the bottom.
 * **Z:** Drawing order. Items with a lower Z value are drawn first, meaning items with higher Z numbers will overlay them. Note that as items move about the game field Z axis, by default their Z axis on the screen changes accordingly. Thus a player character standing behind a box may move in front of the box. Items can however be forced to occupy a static Z position in the screen if needed.
 
