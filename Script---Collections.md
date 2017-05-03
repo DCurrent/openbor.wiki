@@ -107,7 +107,7 @@ for(i=0; i<hole_count; i++)
     hole_instance = get_hole_instance(hole_instance, i);
 }
 ````
-With me so far? What we have done is instruct the engine to run a loop that keeps going until our counter _i_ is greater than the number of holes. Inside the loop, we use the value of _i_ as our index to get the handle for that hole instance, re-writing the __hole_instance__ variable each time. Obviously by itself this loop isn't very useful, so let's add some practical functionality to it.
+With me so far? What we have done is instruct the engine to run a loop that keeps going until our counter _i_ is greater than the number of holes. Inside the loop, we use the value of _i_ as our index to get the handle for that hole instance, re-writing the _hole_instance_ variable each time. Obviously by itself this loop isn't very useful, so let's add some practical functionality to it.
 
 ##### Step 4. Take Action
 
@@ -169,7 +169,7 @@ for(i=0; i<hole_count; i++)
 }
 ````
 
-There's much more you can do here. By inserting a bit of conditional logic, you could search for a specfic hole, or even groups of holes. Maybe you'd only like to move the holes that are at position 400 and below. No problem!
+There's much more you can do here. By inserting a bit of conditional logic, you could search for a specific hole, or even groups of holes. Maybe you'd only like to move the holes that are at position 400 and below. No problem!
 
 ````
 if(pos_x <= 400)
@@ -217,7 +217,7 @@ for(i=0; i<hole_count; i++)
 Simple, yes? Because you have access to the handles (pointers) that comprise collections and the handles that carry them, there is almost nothing you can't do with them by applying a little ingenuity.
 
 * Transferring collections from one parent property to another. 
-* Creating the child collection first, and attaching it's handle to the parent. You could effectively build a module at run time!
+* Creating the child collection first, and attaching its handle to the parent. You could effectively build a module at run time!
 * Develop your own object style functions based on collection handles.
 
 Details on what collections are available and their properties can be found in specific areas of this manual. Experiment and try some things for yourself! As always, see [ChronoCrash](www.chronocrash.com) for any questions.
