@@ -19,13 +19,6 @@ The display screen where images of the game world are drawn.
 * **Y:** Vertical, measured from the topmost pixel to the bottom.
 * **Z:** Drawing order. Items with a lower Z value are drawn first, meaning items with higher Z numbers will overlay them. Note that as items move about the game field Z axis, by default their Z axis on the screen changes accordingly. Thus a player character standing behind a box may move in front of the box. Items can however be forced to occupy a static Z position in the screen if needed.
 
-### Types
-
-* **Base:** As the name implies, Base is a "base" that defines an entity's default Y axis. For example, if the player is standing on the default "floor" of a level, their base is 0. If they jump up onto a wall or platform, their base is now the height of that platform.
-* **X:** Horizontal, that is, left and right. X measurements for game play are usually left to right, but may vary depending on the stage and settings.
-* **Y:** Vertical, up and down. In the game field, Y acts as an altitude, such as when jumping or falling. Y is from bottom to top, typically from the Base.
-* **Z:** Z is the depth in and out of a player's point of view. This usually represents walking laterally in relation to the on screen characters, or Up and Down in relation to the player. Z is measured from away from the player's viewpoint and increases approaching the player.
-
 ## Entity
 
 Entities are the basic interactive objects in a module. Player characters, enemies to fight, obstacles to break - these are all entities. Being the main interactive element, entities are obviously very sophisticated. Entities run animations, execute scripts, have lots of predefined behaviors, "live" or "die", and so on. Much of this manual will be dedicated to building and working with entities. Also see [Model](#model).
