@@ -4,9 +4,11 @@ This is a guide to general scripting concepts in OpenBOR. Specfic functions and 
 
 Collections are groups of child properties attached to a parent property in a one to many relationship. For example, a single level might have one or more holes defined for you to fall into. To access a specific item in a collection, you must break down step by step from parent to child, and then to instance. 
 
-## Examples
+## Use Case & Walk-through
 
-### Getting Started
+### The Basics
+
+#### Getting Started
 
 For our example case, let's use hole access. 
 
@@ -37,7 +39,7 @@ set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x)
 ````
 So we took the x position from earlier, added 10 to it, and set that as the new value for our hole instance.
 
-### Putting It Together
+#### Putting It Together
 
 Let's see what our example case looks like all put together.
 
@@ -61,4 +63,12 @@ pos_x += 10;
 // Apply new position to the hole.
 set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);
 ````
+Not bad ehh? It takes us a couple of steps to get down to the item we want to modify, but like any variable, once we have the item handle it can be reused until the script instance is terminated. But that's just scratching the surface. What happens if we aren't sure which hole we want to mess with, or maybe we just want to mess with all of them. Move onto [Iteration](#iteration) and let's find out!
+
+### Advanced
+
+#### Iteration
+
+There will be times when we just aren't sure which item in the collection we need. Maybe we're looking for one with a specific name or other property. Maybe we just want to do something to all of them. This is where iteration comes in. Remember how earlier we talked about collections being indexed arrays? All you need is a counter variable and the number of items in a collection, and you are ready to get started.
+
 
