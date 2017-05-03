@@ -16,7 +16,7 @@ The engine has now populated _hole_collection_ with a handle that refers to the 
 2. Now we need to get a handle for an individual hole in the holes collection. Collections are just arrays of handles to individual items, so all we need is an index. For this exercise, we'll assume that the first hole is the one we want. Remember that in script, items are 0 indexed, so the first hole is 0, not 1. Let's see this in action.
 ````
 void hole_instance;
-hole_instance = get_hole instance(hole_instance, 0);
+hole_instance = get_hole_instance(hole_instance, 0);
 ````
 See how it works? The get hole instance function gives us the handle to the first hole in the collection of holes. 
 
