@@ -117,7 +117,7 @@ int i;
 int poz_x;
 for(i=0; i<hole_count; i++)
 {
-    // Get the first item from hole collection.
+    // Get the item from hole collection using i as index.
     hole_instance = get_hole_instance(hole_instance, i);
     
     // Get the position of current hole index.
