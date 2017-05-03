@@ -48,7 +48,7 @@ Floating decimal. Controls auto scrolling speed along [Y axis](Glossary#axis).
 
 #### LEVEL_PROP_BASEMAP_COLLECTION
 
-Access the level's collection of [basemaps](basemaps). 
+Level's [collection](Script-Reference#collections) of [basemaps](basemaps). 
 
 #### LEVEL_PROP_BASEMAP_COUNT
 
