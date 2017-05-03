@@ -1,6 +1,4 @@
-# Overview
-
-OpenBOR sports a very powerful and versatile graphic suite, to the point it's almost easier to list the things it can't do rather than what it can. The only downside is the array of options can be rather daunting to a new author. Don't worry though, the very basics are all you need to get a great looking module going.
+Often one of the first questions asked about OpenBOR is what sorts of graphics can it produce. The answer is that it's almost easier to list the things OpenBOR can't do rather than what it can. The only downside is the array of options can be rather daunting to a new author. Don't worry though, the very basics are all you need to get a great looking module going.
 
 In the most basic layout, graphics in OpenBOR are represented by a series of 8bit .png (recommended), .gif, or .pcx "sprites" (see below), displayed on a 32bit screen. Optionally, background images may be 24bit .png files, and multiple scrolling layers are supported. A variety of special effects are available, including rotation, scaling, tinting, clipping, blending (transparency), "mode 7", alpha masking, sine wave, and more. 
 
