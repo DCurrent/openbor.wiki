@@ -1,7 +1,3 @@
-This is a guide to general scripting concepts in OpenBOR. Specfic functions and property instructions are mostly found along side the instructions for that item.
-
-# Collections
-
 Collections are groups of child properties attached to a parent property in a one to many relationship. For example, a single level might have one or more holes defined for you to fall into. To access a specific item in a collection, you must break down step by step from parent to child, and then to instance. 
 
 ## Use Case & Walk-through
