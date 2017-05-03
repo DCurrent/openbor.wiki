@@ -4,7 +4,11 @@ This is a guide to general scripting concepts in OpenBOR. Specfic functions and 
 
 Collections are groups of child properties attached to a parent property in a one to many relationship. For example, a single level might have one or more holes defined for you to fall into. To access a specific item in a collection, you must break down step by step from parent to child, and then to instance. 
 
-Let's use hole access as an example. 
+## Examples
+
+### Getting Started
+
+For our example case, let's use hole access. 
 
 1. For the first step, we'll assume that the hole we're after is in the current level. So all we need to do is call our get level property function with a blank level handle (more on handles below) and the property constant we want.
 ````
@@ -25,6 +29,36 @@ See how it works? The get hole instance function gives us the handle to the firs
 int pos_x;
 pos_x = get_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"));
 ````
-int pos_x
+4. Alright, so we got a property, why not modify it too? That's no problem. We already have the handle, so all that remains is to call the function and insert a new value.
 
+````
+pos_x += 10; // Increase by 10 pixels forward.
+set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);
+````
+So we took the x position from earlier, added 10 to it, and set that as the new value for our hole instance.
+
+### Putting It Together
+
+Let's see what our example case looks like all put together.
+
+````
+void hole_collection;   // Collection of holes.
+void hole_instance;     // Single hole instance.
+int pos_x;              // X position.
+
+// Get hole collection of current level.
+hole_collection = get_level_property(NULL(), openborconstant("LEVEL_PROP_HOLE_COLLECTION"));
+
+// Get the first item from hole collection.
+hole_instance = get_hole_instance(hole_instance, 0);
+
+// Get the X position of hole.
+pos_x = get_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"));
+
+// Add 10 to the hole position.
+pos_x += 10;
+
+// Apply new position to the hole.
+set_hole_property(hole_instance, openborconstant("HOLE_PROP_POSITION_X"), pos_x);
+````
 
