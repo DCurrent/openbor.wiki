@@ -214,5 +214,11 @@ for(i=0; i<hole_count; i++)
 }
 ````
 
-Simple, yes? Collections are immensely powerful, to the point you can almost build modules in run-time! Experiment and try some things for yourself, and as always, see [ChronoCrash](www.chronocrash.com) for any questions.
+Simple, yes? Because you have access to the handles (pointers) that comprise collections and the handles that carry them, there is almost nothing you can't do with them by applying a little ingenuity.
+
+* Transferring collections from one parent property to another. 
+* Creating the child collection first, and attaching it's handle to the parent. You could effectively build a module at run time!
+* Develop your own object based functions based on collection handles.
+
+Details on what collections are available and their properties can be found in specific areas of this manual. Experiment and try some things for yourself! As always, see [ChronoCrash](www.chronocrash.com) for any questions.
 
