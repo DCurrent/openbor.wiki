@@ -1,4 +1,8 @@
-Collections are groups of child properties attached to a parent property in a one to many relationship. For example, a single level might have one or more holes defined for you to fall into. To access a specific item in a collection, you must break down step by step from parent to child, and then to instance. 
+Collections are groups of child properties attached to a parent property in a one to many relationship. For example, a single level might have one or more holes defined for you to fall into. To access a specific item in a collection, you must break down step by step from parent to child, and then to instance.
+
+_entities->entity->animations->animation->frames->frame->attacks->attack->pause_
+
+As you can see in the above layout for attack pause, collections can be and often are nested, in some cases several layers deep. In all cases though the basic steps are the same. Start with the highest level parent, and continue down until you reach the desired property. 
 
 ## Use Case & Walk-through
 
