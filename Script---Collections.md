@@ -218,7 +218,7 @@ Simple, yes? Because you have access to the handles (pointers) that comprise col
 
 * Transferring collections from one parent property to another. 
 * Creating the child collection first, and attaching it's handle to the parent. You could effectively build a module at run time!
-* Develop your own object based functions based on collection handles.
+* Develop your own object style functions based on collection handles.
 
 Details on what collections are available and their properties can be found in specific areas of this manual. Experiment and try some things for yourself! As always, see [ChronoCrash](www.chronocrash.com) for any questions.
 
