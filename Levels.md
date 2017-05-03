@@ -40,8 +40,8 @@ Controls the direction level scrolls if auto scrolling is active. Uses the follo
 
 #### LEVEL_PROP_AUTO_SCROLL_X
 
-Floating decimal. Controls auto scrolling speed along X axis.
+Floating decimal. Controls auto scrolling speed along [X axis](Glossary#axis).
 
 #### LEVEL_PROP_AUTO_SCROLL_Y
 
-Floating decimal. Controls auto scrolling speed along Y axis.
+Floating decimal. Controls auto scrolling speed along [Y axis](Glossary#axis).
