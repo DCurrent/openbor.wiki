@@ -85,4 +85,25 @@ Offset for the player's viewpoint along [Y axis](Glossary#axis).
 
 When this flag is active, the level will end on next engine update.
 
+#### LEVEL_PROP_DAMAGE_FROM_ENEMY
 
+Toggles player taking damage from enemy attacks. When on, attacks still hit but damage is reduced to 0.
+
+* DAMAGE_FROM_ENEMY_OFF
+* DAMAGE_FROM_ENEMY_ON
+
+#### LEVEL_PROP_DAMAGE_FROM_PLAYER
+
+Toggles player attacking other player. When on, player's attacks will pass through another player other.
+
+* DAMAGE_FROM_PLAYER_OFF
+* DAMAGE_FROM_PLAYER_ON
+
+#### LEVEL_PROP_FACING
+
+Toggles forcing the player to face a direction in the level.
+
+* FACING_ADJUST_NONE - No facing adjustment.
+* FACING_ADJUST_RIGHT
+* FACING_ADJUST_LEFT
+* FACING_ADJUST_LEVEL - Face according to level's scroll direction.
