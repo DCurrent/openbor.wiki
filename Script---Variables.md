@@ -6,7 +6,7 @@ In OpenBOR script, all variables have a maximum length of 64 characters (remembe
 
 # Types
 
-Variables in OpenBOR are weakly typed as opposed to strong type. By weak type, we we mean the engine handle's typing for you, and will assign variable types based on the data the contain or the assigning statement. There are advantages and drawbacks to this model.
+Variable type decribes the kind of data the variable contains, and how it will behave when interacting with logic expressions. Variables in OpenBOR are weakly typed as opposed to strong type. By weak typed, we we mean the engine handles typing for you, and will assign or reassign variable types automatically. There are advantages and drawbacks to this model.
 
 In any case, there may be times when you want to know what type OpenBOR has assigned to a variable and act accordingly. To do so, use the _typeof()_ method as follows.
 ````
