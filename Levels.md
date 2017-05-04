@@ -68,5 +68,21 @@ Boss music offset point. See [music](Audio#music).
 
 #### LEVEL_PROP_BOSS_SLOW
 
-Slow motion effect when a boss is defeated.
+Toggles slow motion effect when a boss is defeated. 
+
+* BOSS_SLOW_OFF
+* BOSS_SLOW_ON
+
+#### LEVEL_PROP_CAMERA_OFFSET_X
+
+Offset for the player's viewpoint along [X axis](Glossary#axis).
+
+#### LEVEL_PROP_CAMERA_OFFSET_Y
+
+Offset for the player's viewpoint along [Y axis](Glossary#axis).
+
+#### LEVEL_PROP_COMPLETE_FORCE
+
+When this flag is active, the level will end on next engine update.
+
 
