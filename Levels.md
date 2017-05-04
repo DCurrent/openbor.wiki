@@ -21,7 +21,7 @@ set_level_property(void level_handle, int property, mixed value);
 
 #### LEVEL_PROP_AUTO_SCROLL_DIRECTION
 
-Controls the direction level scrolls if auto scrolling is active. Uses the following integer constants.
+Controls the direction level scrolls if auto scrolling is active.
 
 * SCROLL_RIGHT
 * SCROLL_DOWN
