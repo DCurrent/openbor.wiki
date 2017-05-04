@@ -40,31 +40,31 @@ Controls the direction level scrolls if auto scrolling is active.
 
 #### LEVEL_PROP_AUTO_SCROLL_X
 
-Floating decimal. Controls auto scrolling speed along [X axis](Glossary#axis).
+_float_ - Auto scrolling speed along [X axis](Glossary#axis).
 
 #### LEVEL_PROP_AUTO_SCROLL_Y
 
-Floating decimal. Controls auto scrolling speed along [Y axis](Glossary#axis).
+_float_ - Auto scrolling speed along [Y axis](Glossary#axis).
 
 #### LEVEL_PROP_BASEMAP_COLLECTION
 
-Level's [collection](Script-Reference#collections) of [basemaps](basemaps). 
+_pointer_ - Level's [collection](Script-Reference#collections) of [basemaps](basemaps). 
 
 #### LEVEL_PROP_BASEMAP_COUNT
 
-Number of [basemaps](basemaps) in the level.
+_integer_ - Number of [basemaps](basemaps) in the level.
 
 #### LEVEL_PROP_BOSS_COUNT
 
-Number of [entities](Glossary#entity) marked as a boss.
+_integer_ - Number of [entities](Glossary#entity) marked as a boss.
 
 #### LEVEL_PROP_BOSS_MUSIC_NAME
 
-Filename of [music track](Audio#music) that will play when a boss is spawned into level.
+_string_ - Filename of [music track](Audio#music) that will play when a boss is spawned into level.
 
 #### LEVEL_PROP_BOSS_MUSIC_OFFSET
 
-Boss music offset point. See [music](Audio#music).
+_integer_ - Boss music offset point. See [music](Audio#music).
 
 #### LEVEL_PROP_BOSS_SLOW
 
@@ -107,3 +107,9 @@ Toggles forcing the player to face a direction in the level.
 * FACING_ADJUST_RIGHT
 * FACING_ADJUST_LEFT
 * FACING_ADJUST_LEVEL - Face according to level's scroll direction.
+
+#### LEVEL_PROP_GRAVITY
+
+_float_
+
+Gravity rating for level.
