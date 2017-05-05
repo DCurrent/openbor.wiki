@@ -4,7 +4,19 @@ In OpenBOR script, all variables have a maximum length of 64 characters (remembe
 
 # Types
 
-Variable type describes the kind of data the variable contains, and how it will behave when interacting with logic expressions. One of the fundamental differences between C and OpenBOR Script is that variables in OpenBOR Script are weakly typed as opposed to strong typed. By weak typed, we we mean the engine handles typing for you, and will assign or reassign variable types automatically. There are advantages and drawbacks to this model.
+Variable type describes the kind of data the variable contains, and how it will behave when interacting with logic expressions. One of the fundamental differences between C and OpenBOR Script is that variables in OpenBOR Script are weakly typed as opposed to strong typed. By weak typed, we we mean the engine handles typing for you, and will assign or reassign variable types automatically. 
+
+The obvious advantage to this model is not having to worry about type, but it does mean you need to be wary of what's going on. Take a look at this example.
+
+````
+int i;
+
+i = 0;
+
+i = i + " is a string"; 
+````
+
+In C, this would never work. You'd get a nasty typing error and the application would not compile. But in OpenBOR script, the engine simply reassigns _i_ to a string type, and _i_ is now _"0 is a string"_. It's simple to work with at first, but be careful you don't let it ruin your logic expressions.
 
 In any case, there may be times when you want to know what type OpenBOR has assigned to a variable and act accordingly. To do so, use the _typeof()_ method as follows.
 ````
