@@ -17,6 +17,11 @@ function somefunction()
 
 ## Local
 
+````
+mixed var = getlocalvar(mixed <key>);
+setlocalvar(mixed <key>, mixed <value>);
+````
+
 Local vars can be a little confusing to understand, but they are quite powerful once mastered and are often much better suited for the job than global vars. A local variable is global to all functions within a given individual script instance, and remains persistent until the script is destroyed. For those familiar with object oriented programming, local vars could be considered analogous to class variables.
 
 For example, if you declare a local var in one entity's animation script, that variable is now available to all functions inside that entity's animation script. Since animation scripts stay loaded as long as the entity does, the script var will then remain until the entity is removed from play, even after the function that declared it finishes.
@@ -60,7 +65,7 @@ function somefunction()
 ## Entity 
 
 ````
-setentityvar(void <entity>, mixed <key>, mixed <value>)
+mixed var = setentityvar(void <entity>, mixed <key>, mixed <value>)
 getentityvar(void <entity>, mixed <key>)
 ````
 
@@ -78,7 +83,7 @@ function somefunction()
 ## Globalvars
 
 ````
-setglobalvar(mixed <key>, mixed <value>);
+mixed var = setglobalvar(mixed <key>, mixed <value>);
 getglobalvar(mixed <key>);
 ````
 
