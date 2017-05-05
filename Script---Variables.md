@@ -4,9 +4,91 @@ In OpenBOR script, all variables have a maximum length of 64 characters (remembe
 
 # Scope
 
+## Inline
+
+Inline variables are variables you define inside a given function without specifying the scope. They are unique to that function and only that function. Inline vars are destroyed as soon as the function is finished.
+
+````
+function somefunction()
+{
+     int name = value;
+}
+````
+
+## Local
+
+Local vars can be a little confusing to understand, but they are quite powerful once mastered and are often much better suited for the job than global vars. A local variable is global to all functions within a given individual script instance, and remains persistent until the script is destroyed. For those familiar with object oriented programming, local vars could be considered analogous to class variables.
+
+For example, if you declare a local var in one entity's animation script, that variable is now available to all functions inside that entity's animation script. Since animation scripts stay loaded as long as the entity does, the script var will then remain until the entity is removed from play, even after the function that declared it finishes.
+
+In practical terms, local vars are ideal for transferring information between functions in a script without using tons of parameters or global level variables. They also are perfect for temporary storage of information across multiple instances of a function(s). The best part is that you don't have to worry about clean up since the engine will do it for you.
+
+````
+main()
+{
+    // Set local var.
+    hello();
+
+    // Print local var to log.
+    print_log();
+}
+
+function hello()
+{
+     setlocalvar("test_localvar", "Hello world!");
+}
+
+function print_log()
+{
+     void test = getlocalvar("test_localvar");
+
+     // Print "Example: Hello world!" to log.
+     log("\n Example: " + test);  
+
+}
+````
+
+OpenBOR script includes several predefined local vars. One of the more common examples is getting the entity that called an animation script:
+
+````
+function somefunction()
+{
+     void entity = getlocalvar("self");
+}
+````
+
+## Entity 
+
+````
+setentityvar(void <entity>, mixed <key>, mixed <value>)
+getentityvar(void <entity>, mixed <key>)
+````
+
+Entity variables are attached to an entity pointer. They occupy the global scope, and so are available to any function, anywhere, anytime. This makes them invaluable for storing information about a given entity, for adding special effects, binds, and so on. Entity vars remain until manually removed or the engine is shut down, even if the entity is destroyed. It's therefore important to ensure they are freed or you will waste memory. You could also find yourself with unexpected results should another entity be assigned the same pointer as the old one.
+
+````
+function somefunction()
+{
+     void entity  = getlocalvar("self");
+
+     setentityvar(entity, "birthdate", "2004-01-01");
+}
+````
+
+## Globalvars
+
+````
+setglobalvar(mixed <key>, mixed <value>);
+getglobalvar(mixed <key>);
+````
+
+As their name implies, global vars occupy the global scope. They are tied to nothing aside from the <key> used to identify them, and once defined, they are available to all functions in all scripts at all times. Global vars are even persistent through game saves, so turning off the engine is not always enough to get rid of them. This later caveat can be very powerful if used correctly, but if not accounted for it could introduce serious bugs into your scripts. 
+
+Global vars are extremely potent and versatile, but you should think of them as a last resort rather than a go to. It is best practice to limit yourself to the scope you absolutely need for a given task, and save global vars for the jobs only they can do.
+
 # Types
 
-Variable type decribes the kind of data the variable contains, and how it will behave when interacting with logic expressions. Variables in OpenBOR are weakly typed as opposed to strong type. By weak typed, we we mean the engine handles typing for you, and will assign or reassign variable types automatically. There are advantages and drawbacks to this model.
+Variable type describes the kind of data the variable contains, and how it will behave when interacting with logic expressions. Variables in OpenBOR are weakly typed as opposed to strong type. By weak typed, we we mean the engine handles typing for you, and will assign or reassign variable types automatically. There are advantages and drawbacks to this model.
 
 In any case, there may be times when you want to know what type OpenBOR has assigned to a variable and act accordingly. To do so, use the _typeof()_ method as follows.
 ````
