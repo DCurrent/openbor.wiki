@@ -1,1 +1,1 @@
-Moved to [OpenBOR Wiki](http://www.chronocrash.com/apps/wikkawiki/Glossary).
+Moved to [OpenBOR Wiki](http://www.chronocrash.com/apps/wiki/obor/index.php?title=Glossary).
