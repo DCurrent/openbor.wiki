@@ -1,1 +1,0 @@
-See [OpenBOR wiki](http://www.chronocrash.com/apps/wiki/obor/index.php?title=Audio_Overview).
