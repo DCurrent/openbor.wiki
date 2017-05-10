@@ -1,5 +1,2 @@
-Welcome to the Openbor wiki! This is a manual in progress for building modules (games) with the OpenBOR engine. Just click an article to get started.
-
-## Basics
-* [Glossary of Terms](Glossary) - Better start here. This will explain a lot of the nomenclature you'll see elsewhere throughout the Wiki, and outline a few concepts along the way.
+This wiki is reserved for coding and development notes. If you are looking for the OpenBOR Wiki manual on use of the engine and module building, please see [here](http://www.chronocrash.com/apps/wiki/obor/).
 
