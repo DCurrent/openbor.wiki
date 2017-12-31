@@ -13,7 +13,6 @@ Run _engine/build.bat_. By default this will attempt to compile all available pl
 | All Platforms | All |
 | Darwin | 10 |
 | Linux | 4 | 
-| Opendingux | 8 | 
 | PSP | 1 | 
 | Vita | 2 | 
 | WII | 7 |
