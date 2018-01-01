@@ -6,7 +6,7 @@ Repeat the process for other platforms.
 
 ## Compile
 
-Run _engine/build.bat_. By default this will attempt to compile all available platforms. To compile a single platform, open _engine/build.bat_ and modify `bash.exe version.sh all`, replacing `all` with the platform ID of your choice. 
+Run _engine/build.bat_. By default this will attempt to compile all available platforms. To compile a single platform, open _engine/build.bat_ and modify `bash.exe build.sh all`, replacing `all` with the platform ID of your choice. 
 
 | Platform | ID | 
 | ------------- |:-------------:| 
