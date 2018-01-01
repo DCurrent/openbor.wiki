@@ -1,8 +1,12 @@
 ## Initial Preparation
 
-To compile a build, you must first extract the affiliated platform directory contents in tools. For example, to compile the Windows build, locate _tools/win-sdk_, and open the archive located inside. The archive will contain a _win-sdk_ folder. Extract the contents of the archive's _win-sdk_ folder to _tools/win-sdk_. You should now be able to compile Windows builds.
+### Extraction
+All platforms require their respective tool archives to be extracted before compiling. The following is a step by step guide using the Windows platform as an example. Unless noted below for specfic platforms, no additional steps are required.
 
-Repeat the process for other platforms. 
+1. Download or clone the OpenBOR git repository into a location of your choice. The repository should contain an _engine_ and _tools_ directory. [[media/openbor-folder-top.PNG]]
+1. Open the _tools/win-sdk_ directory. You should find an archive file inside also named _win-sdk_. [[media/openbor-folder-win-sdk.PNG]]
+1. Upon opening the _win-sdk_ archive, you will notice it contains a directory named (surprise), _win-sdk_. [[media/openbor-folder-win-sdk-rar.PNG]]
+1. Extract the contents of _archive win-sdk_ to _tools/win-sdk_. [[media/openbor-folder-win-sdk-extracted.PNG]]
 
 ## Compile
 
