@@ -54,9 +54,9 @@ Build.bat - Batch file that compiles all platforms using prebuilt SDK(s)
 
 ## Notes
 
-By default the build script will attempt to compile all available platforms. To compile a single platform, run bash with build.sh <platform ID>.
+By default the build script will attempt to compile all available platforms. To compile a single platform, run bash with `build.sh <platform ID>`.
 
-For Windows, open _engine/build.bat_ and modify `bash.exe build.sh all`, replacing `all` with the <platform ID> of your choice. 
+For Windows, open _engine/build.bat_ and modify `bash.exe build.sh all`, replacing `all` with the `<platform ID>` of your choice. 
 
 | Platform | ID | 
 | ------------- |:-------------:| 
