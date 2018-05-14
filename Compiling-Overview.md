@@ -46,7 +46,7 @@ Build.sh - Script file that compiles using various SDK environments (PSP, Dreamc
 ### Requirements 
 
 * Windows
-* Tools (part of the OpenBOR git repository) https://github.com/DCurrent/openbor/tree/master/tools
+* Tools (As of 2017-04-01 Tools folder is no longer a separate repository. Just check out from the OpenBOR repository and Tools will be included.)
 
 ### Execution:
 
