@@ -6,9 +6,9 @@ Linux (Ubuntu)
 
 ### PSPSDK   
 
-svn://ps2dev.org/psp/trunk/psptoolchain
-svn://ps2dev.org/psp/trunk/zlib
-svn://ps2dev.org/psp/trunk/libpng
+* svn://ps2dev.org/psp/trunk/psptoolchain
+* svn://ps2dev.org/psp/trunk/zlib
+* svn://ps2dev.org/psp/trunk/libpng
 
 ### Open2X:   
 
