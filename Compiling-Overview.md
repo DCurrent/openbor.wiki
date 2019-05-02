@@ -28,6 +28,8 @@ Install necessary SDL Components with Synaptic Package Manager
 * SDL_gfx-devel (Debian/Ubuntu name: libsdl2-gfx-dev)
 * zlib-devel (Debian/Ubuntu name: zlib1g-dev)
 * libpng-devel (Debian/Ubuntu name: libpng12-dev)
+* libvorbis-dev 
+* libvpx-dev
 
 For 64-bit Ubuntu/Debian, download getlibs (http://ubuntuforums.org/showthread.php?t=474790) and use it to install the SDL components listed above instead of Synaptic. For both 32-bit and 64-bit systems, yasm is also needed.
 
