@@ -4,18 +4,6 @@
 
 Linux (Ubuntu)
 
-### PSPSDK   
-
-* svn://ps2dev.org/psp/trunk/psptoolchain
-* svn://ps2dev.org/psp/trunk/zlib
-* svn://ps2dev.org/psp/trunk/libpng
-
-### Open2X:   
-
-http://wiki.open2x.org/open2x/wiki/index.php
-* Grab Toolchain
-* Grab Prebuilt Libraries
-
 ### KOS      
 
 http://sourceforge.net/projects/cadcdev/
@@ -65,9 +53,6 @@ For Windows, open _engine/build.bat_ and modify `bash.exe build.sh all`, replaci
 | All Platforms | All |
 | Darwin | 10 |
 | Linux | 4 | 
-| PSP | 1 | 
-| Vita | 2 | 
-| WII | 7 |
 | Windows | 5 |
 
 Completed binaries will be placed in _engine/releases_ folder.
