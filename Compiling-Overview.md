@@ -1,58 +1,142 @@
-## Compiling using your own SDK(s)
+# Compiling OpenBOR
 
-### Requirements 
+OpenBOR requires a **64-bit target architecture**.
 
-Linux (Ubuntu)
+Desktop builds use **CMake 3.22 or newer**. Android uses its own **Gradle/NDK** build system.
 
-### KOS      
+For more detailed setup information, see `COMPILING.md` in the OpenBOR repository.
 
-http://sourceforge.net/projects/cadcdev/
+## Windows
 
-### Linux    
+The recommended Windows environment is **MSYS2 UCRT64** with GCC, CMake, Ninja, Git, SDL2, zlib, Vorbis, Ogg, libpng, and libvpx installed.
 
-Install necessary SDL Components with Synaptic Package Manager
+Open an **MSYS2 UCRT64** terminal and run from the OpenBOR repository root:
 
-* SDL-devel (Debian/Ubuntu name: libsdl2-dev)
-* SDL_gfx-devel (Debian/Ubuntu name: libsdl2-gfx-dev)
-* zlib-devel (Debian/Ubuntu name: zlib1g-dev)
-* libpng-devel (Debian/Ubuntu name: libpng12-dev)
-* libvorbis-dev 
-* libvpx-dev
+```sh
+rm -rf build
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_WIN=ON -DTARGET_ARCH=AMD64
+cmake --build build --parallel
+```
 
-For 64-bit Ubuntu/Debian, download getlibs (http://ubuntuforums.org/showthread.php?t=474790) and use it to install the SDL components listed above instead of Synaptic. For both 32-bit and 64-bit systems, yasm is also needed.
+Output:
 
-### Windows  
+```text
+engine/releases/WINDOWS/OpenBOR-x64.exe
+```
 
-http://www.mingw.org/
+## Linux
 
-Install necessary SDL components from http://libsdl.org/download-2.0.php
+Install GCC, CMake, Ninja, Git, SDL2, Vorbis, libpng, and libvpx.
 
-### Execution
+### AMD64
 
-Build.sh - Script file that compiles using various SDK environments (PSP, Dreamcast, Gp2x, Linux, Windows, and Wii)
+```sh
+rm -rf build
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_LINUX=ON -DTARGET_ARCH=AMD64
+cmake --build build --parallel
+```
 
-## Compiling using prebuilt SDK(s)
+Output:
 
-### Requirements 
+```text
+engine/releases/LINUX/OpenBOR
+```
 
-* Windows
-* Tools (As of 2017-04-01 Tools folder is no longer a separate repository. Just check out from the OpenBOR repository and Tools will be included.)
+### ARM64
 
-### Execution:
+On a native ARM64 Linux system:
 
-Build.bat - Batch file that compiles all platforms using prebuilt SDK(s)
+```sh
+rm -rf build
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_LINUX=ON -DTARGET_ARCH=ARM64
+cmake --build build --parallel
+```
+
+Output:
+
+```text
+engine/releases/LINUX/OpenBOR-arm64
+```
+
+## macOS
+
+Install CMake, Ninja, SDL2, Vorbis, Ogg, and libvpx with Homebrew.
+
+For an ARM64 build:
+
+```sh
+rm -rf build
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBUILD_DARWIN=ON -DTARGET_ARCH=ARM64
+cmake --build build --parallel
+```
+
+Output:
+
+```text
+engine/releases/DARWIN/OpenBOR.app
+```
+
+Universal ARM64/x86-64 builds are also supported when the required dependency trees are available.
+
+## Android
+
+Android builds use the Gradle project under `engine/android/` and target **arm64-v8a only**.
+
+Required tools:
+
+* JDK 17
+* Android SDK Platform 35
+* Android Build Tools 36.0.0
+* Android NDK 21.4.7075529
+
+Install the Android packages:
+
+```sh
+sdkmanager "platforms;android-35" "build-tools;36.0.0" "ndk;21.4.7075529"
+```
+
+Then, from the repository root:
+
+```sh
+cd engine
+bash version.sh
+cd android
+chmod +x gradlew
+./gradlew --no-daemon clean assembleDebug
+```
+
+Output:
+
+```text
+engine/android/app/build/outputs/apk/debug/OpenBOR.apk
+```
+
+See `engine/android/README` for release signing and standalone game packaging.
+
+## Docker
+
+Docker is optional. The supplied dev container provides cross-compilation environments for:
+
+* Windows AMD64
+* Linux AMD64
+* Linux ARM64
+
+Build the container:
+
+```sh
+docker build -t openbor .devcontainer
+```
+
+Run all configured desktop builds:
+
+```sh
+docker run -it --rm -v "$(pwd):/workspace" openbor ./build-all.sh
+```
+
+Android is built separately with Gradle/NDK.
 
 ## Notes
 
-By default the build script will attempt to compile all available platforms. To compile a single platform, run bash with `build.sh <platform ID>`.
+The old `engine/Makefile`, `engine/build.sh`, `engine/build.bat`, platform IDs, and bundled SDK build system are no longer supported.
 
-For Windows, open _engine/build.bat_ and modify `bash.exe build.sh all`, replacing `all` with the `<platform ID>` of your choice. 
-
-| Platform | ID | 
-| ------------- |:-------------:| 
-| All Platforms | All |
-| Darwin | 10 |
-| Linux | 4 | 
-| Windows | 5 |
-
-Completed binaries will be placed in _engine/releases_ folder.
+Git must be available on `PATH` because OpenBOR uses the repository revision when generating version information.
